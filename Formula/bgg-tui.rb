@@ -1,7 +1,7 @@
 class BggTui < Formula
   desc "TUI application for BoardGameGeek"
   homepage "https://github.com/hiroaqii/bgg-tui"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
@@ -9,22 +9,22 @@ class BggTui < Formula
 
     on_intel do
       url "https://github.com/hiroaqii/bgg-tui/releases/download/v#{version}/bgg-tui_darwin_amd64.tar.gz"
-      sha256 "2410e19444946886e1e39eef75ed378ea27badc8f9a8342007ac0d5502304fbc"
+      sha256 "ebfb4bf13a65c6360a4cd3cfa120998ac0783588baaf03bd8487063a0505bb05"
     end
     on_arm do
       url "https://github.com/hiroaqii/bgg-tui/releases/download/v#{version}/bgg-tui_darwin_arm64.tar.gz"
-      sha256 "60397b18f11a6f995fe7bb7a8c2ec2ed921296ef33d9013ea286d3f6436d5477"
+      sha256 "ff5451427de9244f01ff2338934b6355fd5702752a0a9e7b512c8464f6a0eb58"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/hiroaqii/bgg-tui/releases/download/v#{version}/bgg-tui_linux_amd64.tar.gz"
-      sha256 "4bfee55efefd3480ea9a55a662e0f3805514681ce5491fd42248ef94e29adc37"
+      sha256 "a16c06d70e2b96726993e81f82b51a36bab893b942df6cfd78c7a506f2244782"
     end
     on_arm do
       url "https://github.com/hiroaqii/bgg-tui/releases/download/v#{version}/bgg-tui_linux_arm64.tar.gz"
-      sha256 "a14ad9621925a2bc73d8124cd8870c133a7d1118f4deb15a6b21c7df59dc9af6"
+      sha256 "844ddadc3c1428d922122d7924df6149e3cb8da10936865a129836e1283eda4c"
     end
   end
 

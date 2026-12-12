@@ -1,12 +1,12 @@
 class Gitframe < Formula
   desc "Terminal workspace for reviewing Git changes, source, and history"
   homepage "https://github.com/hiroaqii/gitframe"
-  version "0.1.15"
+  version "0.1.16"
   license "MIT"
 
   on_macos do
     url "https://github.com/hiroaqii/gitframe/releases/download/v#{version}/gitframe-v#{version}-macos-arm64.tar.gz"
-    sha256 "7cff0dca86d15b95491c5e0b4ae9ada0e40b6c0193b347cead0f9b4405765755"
+    sha256 "46d596b8eb03badc2c21701b795fcf827b0241903c9da45e65771a277aa9a6a2"
 
     depends_on arch: :arm64
     depends_on macos: :sequoia
@@ -14,7 +14,7 @@ class Gitframe < Formula
 
   on_linux do
     url "https://github.com/hiroaqii/gitframe/releases/download/v#{version}/gitframe-v#{version}-linux-x86_64.tar.gz"
-    sha256 "faa3c56f80d39aa72a45574a28b427c6a5670503c6e3bda390f4afa5d54530d2"
+    sha256 "b3fdbca61f8b5a4d83323bdaf567e9998dbdd673818a7943cf13a261b2e2d20c"
 
     depends_on arch: :x86_64
   end
